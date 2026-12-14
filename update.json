@@ -1,5 +1,6 @@
 {
-  "versionCode": 6,
-  "version": "1.5.0",
-  "notes": "PTC now checks for required Android updates on startup and in Settings."
+  "version": "1.6.0",
+  "versionCode": 7,
+  "notes": "What's New in PTC v1.6.0\n\n🔔 Push Notifications\nReceive notifications for new messages and photos even when the app is in the background or removed from recent apps.\n\n💬 Improved In-App Notifications\nGet instant notification banners while using the app.\n\n⚙️ Notification Settings\nCheck your notification status and manage permissions directly from Settings.\n\n🔄 Automatic Reconnection\nNotification registration automatically retries when your internet connection is restored.\n\n📦 Optimized App Size\nSmaller download size while retaining all existing features.\n\nNote: Please allow notification permissions after updating to receive message alerts.",
+  "notesMarkdown": "**What's New in PTC v1.6.0**\n\n🔔 **Push Notifications**\nReceive notifications for new messages and photos even when the app is in the background or removed from recent apps.\n\n💬 **Improved In-App Notifications**\nGet instant notification banners while using the app.\n\n⚙️ **Notification Settings**\nCheck your notification status and manage permissions directly from Settings.\n\n🔄 **Automatic Reconnection**\nNotification registration automatically retries when your internet connection is restored.\n\n📦 **Optimized App Size**\nSmaller download size while retaining all existing features.\n\n**Note:** Please allow notification permissions after updating to receive message alerts."
 }
